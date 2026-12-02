@@ -153,7 +153,7 @@ publications:
     year: 2026
     type: journal
     selected: true
-    url: ""
+    url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404191"
   - title: "Detecting Security Vulnerabilities Using a GPT Model"
     title_ko: "GPT 모델을 활용한 보안취약점 탐색"
     authors: "Jooyoung Jang, <strong>Jaeho Bae</strong>, Daeseok Kim, Jaechang Nam"
